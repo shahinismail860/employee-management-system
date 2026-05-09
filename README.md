@@ -42,6 +42,8 @@
    ```
    *The API will be available at `http://127.0.0.1:8000`.*
 
+> **Note for Android Emulators:** The Flutter app is pre-configured to use `10.0.2.2:8000` to connect to the host's localhost. If testing on a physical device or Web, you may need to update the `apiUrl` in `lib/main.dart` to your machine's local IP address.
+
 **Admin Credentials:**
 - **Email**: `admin@example.com`
 - **Password**: `password123`

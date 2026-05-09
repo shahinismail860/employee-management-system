@@ -3,8 +3,8 @@ import 'package:http/http.dart' as http;
 import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
-// IMPORTANT: Change this URL to your backend IP (e.g. http://10.0.2.2:8000/api for Android Emulator)
-const String apiUrl = 'http://127.0.0.1:8000/api';
+// IMPORTANT: For Android Emulator use 10.0.2.2 instead of 127.0.0.1
+const String apiUrl = 'http://10.0.2.2:8000/api';
 
 void main() {
   runApp(const EmployeeApp());

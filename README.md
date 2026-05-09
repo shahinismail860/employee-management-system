@@ -1,7 +1,5 @@
 # Employee Management System
 
-A full-stack application built for an interview assignment. It features a Laravel backend and a Flutter mobile frontend for managing employees.
-
 ## 🚀 Features
 - **Employee List**: View all employees.
 - **Tenure Flag**: Employees active for more than 5 years are highlighted in **green**.

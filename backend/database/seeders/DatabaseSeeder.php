@@ -21,6 +21,6 @@ class DatabaseSeeder extends Seeder
             'password' => \Illuminate\Support\Facades\Hash::make('password123'),
         ]);
 
-        \App\Models\Employee::factory(50)->create();
+        \App\Models\Employee::factory(15)->create();
     }
 }

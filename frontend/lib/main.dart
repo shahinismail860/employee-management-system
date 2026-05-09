@@ -157,10 +157,17 @@ class _DashboardScreenState extends State<DashboardScreen> {
     );
 
     if (response.statusCode == 200) {
-      setState(() {
-        employees = json.decode(response.body);
-        isLoading = false;
-      });
+      try {
+        setState(() {
+          employees = json.decode(response.body);
+          isLoading = false;
+        });
+      } catch (e) {
+        setState(() => isLoading = false);
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('Failed to parse employees: $e')),
+        );
+      }
     } else {
       setState(() => isLoading = false);
       if (response.statusCode == 401) logout(); // Token expired

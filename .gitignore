@@ -1,0 +1,36 @@
+# Laravel
+backend/.env
+backend/vendor/
+backend/storage/*.key
+backend/public/storage
+backend/public/hot
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/database/*.sqlite
+backend/database/*.sqlite-journal
+
+# Flutter
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/build/
+frontend/.pub-cache/
+frontend/.pub/
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/android/key.properties
+frontend/android/app/src/main/res/raw/
+frontend/android/.gradle
+frontend/android/local.properties
+
+# General
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.bak
+*.tmp
+node_modules/
